@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { loadStripe } from "@stripe/stripe-js";
 import { Elements, useStripe, useElements, CardElement } from "@stripe/react-stripe-js";
-const API_URL = import.meta.env.VITE_REACT_APP_API_URL; 
+const API_URL = process.env.NEXT_PUBLIC_REACT_APP_API_URL; 
 
 const stripePromise = loadStripe("pk_test_51QyXoa2cwOoBDHjfP7ww3jHcFNoqjjGMSqJuFC12ARkenMVmsXm17VYpEi3sj3hsexylHTsfsL0ThlWguTlcvCS000TmHKEIur");
 

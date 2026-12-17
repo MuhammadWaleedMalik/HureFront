@@ -15,7 +15,7 @@ const HUREvents = () => {
   const [filteredEvents, setFilteredEvents] = useState(events);
   const [loading, setLoading] = useState(true);
   
- const APIURL=import.meta.env.VITE_API_URL
+ const APIURL=process.env.NEXT_PUBLIC_API_URL
 
 
 

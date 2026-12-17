@@ -1,32 +1,32 @@
 import { Routes, Route,Outlet } from 'react-router-dom';
 import Layout from './components/Layout';
-import Home from './pages/Home';
-import Blog from './pages/Blog';
-import Login from './pages/Login';
-import SignUp from './pages/SignUp';
-import NotFound from './pages/NotFound';
-import Pricing from './pages/Pricing';
-import Privacy from './pages/Privacy';
-import Terms from './pages/Terms';
-import Aboutus from './pages/Aboutus';
+import Home from './views/Home';
+import Blog from './views/Blog';
+import Login from './views/Login';
+import SignUp from './views/SignUp';
+import NotFound from './views/NotFound';
+import Pricing from './views/Pricing';
+import Privacy from './views/Privacy';
+import Terms from './views/Terms';
+import Aboutus from './views/Aboutus';
 import ProtectedRoute from './components/ProtectedRoute';
 import Cookie from './components/Cookie';
 import HUREHire from './components/Hire';
 import HUREEvents from './components/Events';
-import ContactPage from './pages/ContactPage';
-import FAQs from './pages/FAQs';
+import ContactPage from './views/ContactPage';
+import FAQs from './views/FAQs';
 import HUREConnect from './components/Connect';
 import DemoRequestPage from './components/RequestDemo';
-import UserDashboard from './pages/UsersDashboard';
-import ClinicDashboard from './pages/ClinicDashboard';
+import UserDashboard from './views/UsersDashboard';
+import ClinicDashboard from './views/ClinicDashboard';
 import Core from './components/Core';
 
 // Admin components
 import Sidebar from './components/Sidebar';
-import Dashboard from './pages/Dashboard';
-import ContentManagement from './pages/ContentManagement';
-import UserManagement from './pages/UserManagement';
-import BlogManagement from './pages/BlogManagement';
+import Dashboard from './views/Dashboard';
+import ContentManagement from './views/ContentManagement';
+import UserManagement from './views/UserManagement';
+import BlogManagement from './views/BlogManagement';
 import Notifications from './components/Notifications';
 
 function AdminLayout() {

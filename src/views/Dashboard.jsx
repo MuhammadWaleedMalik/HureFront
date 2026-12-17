@@ -17,7 +17,7 @@ const Dashboard = () => {
         setLoading(true);
         setError(null);
 
-        const baseUrl = import.meta.env.VITE_API_URL || '';
+        const baseUrl = process.env.NEXT_PUBLIC_API_URL || '';
 
         // Fetch all data in parallel
         const [totalUsers, latestUsersRes, usersRes, clinicsRes] = await Promise.all([

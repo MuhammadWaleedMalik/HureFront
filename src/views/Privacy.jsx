@@ -102,7 +102,7 @@ const Privacy = () => {
     },
     {
       title: t("8. Contact & Questions"),
-      content: t(`For privacy concerns or data inquiries, contact our Data Protection Officer at support@gethure.com
+      content: t(`For privacy concerns or data inquiries, contact our Data Protection Officer at lvstaghauler@info.com
       We respond to all requests within 15 days, in accordance with applicable laws.`),
       icon: t("📧")
     }
@@ -227,7 +227,7 @@ const Privacy = () => {
             {t("For any privacy concerns or data requests:")}
           </motion.p>
           <motion.a
-            href="mailto:support@gethure.com"
+            href="mailto:lvstaghauler@info.com"
             className="text-xl font-medium inline-block"
             style={{ color: styles.primaryColor1 }}
             whileHover={{ 
@@ -236,7 +236,7 @@ const Privacy = () => {
             }}
             transition={{ duration: 0.2 }}
           >
-            Info@gethure.com
+            lvstaghauler@info.com
           </motion.a>
           <motion.div 
             className="mt-8"

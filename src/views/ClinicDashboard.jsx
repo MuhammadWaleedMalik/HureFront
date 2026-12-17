@@ -18,7 +18,7 @@ const ClinicDashboard = () => {
   const [selectedJob, setSelectedJob] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState(null);
-  const APIURL=import.meta.env.VITE_API_URL
+  const APIURL=process.env.NEXT_PUBLIC_API_URL
 
   // Event states
   const [newEvent, setNewEvent] = useState({

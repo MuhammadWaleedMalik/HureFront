@@ -25,7 +25,7 @@ const HUREConnect = () => {
     category: 'General',
     visibility: 'Role-Based'
   });
-  const APIURL=import.meta.env.VITE_API_URL
+  const APIURL=process.env.NEXT_PUBLIC_API_URL
 
   // Get user from local storage
   const [currentUser, setCurrentUser] = useState(null);

@@ -11,7 +11,7 @@ const UserDashboard = () => {
   // Get user info from local storage
   const user = JSON.parse(localStorage.getItem('user'));
   const userEmail = user.email;
-  const APIURL=import.meta.env.VITE_API_URL
+  const APIURL=process.env.NEXT_PUBLIC_API_URL
 
   useEffect(() => {
     const fetchApplications = async () => {

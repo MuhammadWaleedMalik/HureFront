@@ -17,7 +17,7 @@ const BlogManagement = () => {
     const fetchBlogs = async () => {
       try {
         setLoading(true);
-        const response = await fetch(`${import.meta.env.VITE_API_URL}/api/blog/get`);
+        const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/blog/get`);
         if (!response.ok) throw new Error('Failed to fetch blogs');
         const data = await response.json();
         setBlogs(data || []);
@@ -41,7 +41,7 @@ const BlogManagement = () => {
   const handleAddBlog = async () => {
     try {
       setLoading(true);
-      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/blog/add`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/blog/add`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -64,7 +64,7 @@ const BlogManagement = () => {
   const handleUpdateBlog = async () => {
     try {
       setLoading(true);
-      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/blog/update/${editingBlog._id}`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/blog/update/${editingBlog._id}`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -89,7 +89,7 @@ const BlogManagement = () => {
   const handleDeleteBlog = async (id) => {
     try {
       setLoading(true);
-      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/blog/delete/${id}`, {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/blog/delete/${id}`, {
         method: 'DELETE'
       });
 

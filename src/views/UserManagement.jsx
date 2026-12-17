@@ -17,8 +17,8 @@ const UserManagement = () => {
         setError(null);
         
         const [usersRes, clinicsRes] = await Promise.all([
-          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard/users`),
-          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard/clinics`)
+          fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/dashboard/users`),
+          fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/dashboard/clinics`)
         ]);
 
         if (!usersRes.ok || !clinicsRes.ok) {

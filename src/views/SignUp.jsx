@@ -8,7 +8,7 @@ import styles from '../../styles/colors.module.scss';
 const SignUp = () => {
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const APIURL=import.meta.env.VITE_API_URL
+  const APIURL=process.env.NEXT_PUBLIC_API_URL
 
   const [formData, setFormData] = useState({
     name: "",

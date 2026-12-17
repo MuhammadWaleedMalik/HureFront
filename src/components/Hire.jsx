@@ -13,7 +13,7 @@ const HUREHire = () => {
     dispatch(fetchJobs());
   }, [dispatch]);
 
-  const APIURL=import.meta.env.VITE_API_URL
+  const APIURL=process.env.NEXT_PUBLIC_API_URL
   const [filteredJobs, setFilteredJobs] = useState([]);
   
 
